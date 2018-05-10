@@ -1,3 +1,3 @@
 Welcome to the FishNet wiki!
 
-![]([url=https://flic.kr/p/22TGD5W][img]https://farm5.staticflickr.com/4684/39310119842_4ee9f63847_b.jpg[/img][/url][url=https://flic.kr/p/22TGD5W]Water[/url] by [url=https://www.flickr.com/photos/diverjoe/]Joseph Martine[/url], on Flickr)
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/diverjoe/39310119692/in/album-72157689968629071/" title="Dashboard"><img src="https://farm5.staticflickr.com/4687/39310119692_db3ea9de3e_z.jpg" width="640" height="361" alt="Dashboard"></a>
