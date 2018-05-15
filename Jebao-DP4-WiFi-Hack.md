@@ -24,9 +24,9 @@ int RCLK_Pin = 12;  //pin 12 on the 75HC595 latch
 int SRCLK_Pin = 13; //pin 11 on the 75HC595 clk
 // Update these with values suitable for your network.
 
-const char* ssid = "GottaBounce";
-const char* password = "Asdf1234";
-const char* mqtt_server = "192.168.0.28";
+const char* ssid = "your wifi name";
+const char* password = "your wifi password";
+const char* mqtt_server = "your mqtt broker ip address (Raspberry?)";
 
 WiFiClient espClient;
 PubSubClient client(espClient);
@@ -137,7 +137,7 @@ void setup() {
   ArduinoOTA.setHostname("ESP_JebaoDP4");
 
   // No authentication by default
-  ArduinoOTA.setPassword((const char *)"333");
+  ArduinoOTA.setPassword((const char *)"your chosen OTA password");
 
   ArduinoOTA.onStart([]() {
     Serial.println("Start");
