@@ -7,6 +7,8 @@
 
 ## Close up of the colored wires from the ESP8266 plugged into the connector on the controller board
 <img src="https://raw.githubusercontent.com/diverjoe/FishNet/master/ESP8266/ESP_JebaoDP4/Pics/Upclose%20of%20wires%20going%20into%20controller%20side.JPG">
+
+## Close up of other end of cable being removed.  It is plugged into the card that controls the screen in the middle of the box.
 <img src="https://raw.githubusercontent.com/diverjoe/FishNet/master/ESP8266/ESP_JebaoDP4/Pics/Upclose%20of%20interface%20side.JPG">
 
 ## Pictures of the Front of the doser along with the VOSS bottles for chemicals
