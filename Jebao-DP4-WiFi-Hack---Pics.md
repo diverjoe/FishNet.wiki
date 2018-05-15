@@ -14,8 +14,8 @@
 ## Pictures of the Front of the doser along with the VOSS bottles for chemicals
 <img src="https://raw.githubusercontent.com/diverjoe/FishNet/master/ESP8266/ESP_JebaoDP4/Pics/Front%20of%20my%20DP4%20box.JPG">
 <img src="https://raw.githubusercontent.com/diverjoe/FishNet/master/ESP8266/ESP_JebaoDP4/Pics/Close%20up%20of%20bottles%202.JPG">
-<img src="https://raw.githubusercontent.com/diverjoe/FishNet/master/ESP8266/ESP_JebaoDP4/Pics/Close%20up%20of%20bottles%203.JPG">
-<img src="https://raw.githubusercontent.com/diverjoe/FishNet/master/ESP8266/ESP_JebaoDP4/Pics/Close%20up%20of%20bottles.JPG">
+
+##  GH Dosing container in the large container along with not-so-pretty 1st try dosing box.
 <img src="https://raw.githubusercontent.com/diverjoe/FishNet/master/ESP8266/ESP_JebaoDP4/Pics/Tubes%20and%20holder%20for%20VOSS%20bottles.JPG">
 
 ## Dosing tubes fed through plastic wire wrap to keep them together on way up to tank
