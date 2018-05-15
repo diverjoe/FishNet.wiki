@@ -5,7 +5,7 @@
 ([How to Open DP4 case](https://www.youtube.com/watch?v=teepWMIdtqo))
 
 ## ESP Code
-`
+
 #include <ESP8266WiFi.h>
 #include <PubSubClient.h>
 #include "Arduino.h"
@@ -177,5 +177,4 @@ void loop() {
 }
 
 
-`
 
