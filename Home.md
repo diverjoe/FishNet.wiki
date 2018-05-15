@@ -1,3 +1,5 @@
-Welcome to the FishNet wiki!
+# Connection Diagram
+<img src="https://raw.githubusercontent.com/diverjoe/FishNet/master/ESP8266/ESP_JebaoDP4/Pics/Jebao%20DP4%20ESP8266%20Circuit.png" alt="AquaEscape Architecture.png">
 
-<img src="https://farm5.staticflickr.com/4687/39310119692_db3ea9de3e_z.jpg" width="640" height="361" alt="Dashboard">
+## Video to show how to open DP4
+[Open DP4]([https://www.youtube.com/watch?v=teepWMIdtqo])
