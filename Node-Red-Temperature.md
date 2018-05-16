@@ -1,5 +1,5 @@
 ## Temperature Flow
-<img src="https://raw.githubusercontent.com/diverjoe/FishNet/master/master/Node%20Red/Pics/Temperature.png">
+<img src="https://raw.githubusercontent.com/diverjoe/FishNet/blob/master/Node%20Red/Pics/Temperature.png">
 
 ## Flow (Node Red Code)
 ```JSON
