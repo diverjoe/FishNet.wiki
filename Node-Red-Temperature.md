@@ -12,9 +12,6 @@
 * Temperature is changed to a heater command based on a temperature set in the UI
 
 
-<p>&nbsp;</p>
-<p>README.txt</p>
-<p>&nbsp;</p>
 <div id="list">
   <p><iframe src="https://raw.githubusercontent.com/diverjoe/FishNet/master/Node%20Red/Temperature/flow.json" frameborder="0" height="400"
       width="95%"></iframe></p>
