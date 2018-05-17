@@ -7,3 +7,4 @@
     * [Jebao DP4 WiFi Hack](https://github.com/diverjoe/FishNet/wiki/Jebao-DP4-WiFi-Hack)
       * [How-to Pics](https://github.com/diverjoe/FishNet/wiki/Jebao-DP4-WiFi-Hack---Pics)
       * [ESP8266 Code](https://github.com/diverjoe/FishNet/wiki/Jebao-DP4-WiFi-Hack---ESP8266-Code)
+* [ESP8266](https://github.com/diverjoe/FishNet/wiki/ESP8266)
