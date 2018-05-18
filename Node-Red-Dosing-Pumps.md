@@ -1,4 +1,6 @@
-## This is DIY, so why didn't I just use the peristaltic pumps that are on AliExpress, Ebay and Amazon?  Well it comes back to mass production.  
+## This is DIY, so why didn't I just use the peristaltic pumps that are on AliExpress, Ebay and Amazon?  
+Well it comes back to mass production:
+  
 * The pumps themselves run $9-$30 depending on where/what you get.  
 * A project box would run $15. 
 * 4 channel Relay to switch the pumps on and off are $5
